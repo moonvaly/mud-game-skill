@@ -1,0 +1,10 @@
+# Player save files - personal data, not for version control
+skills/mud-game/saves/*.json
+skills/mud-game/saves/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
